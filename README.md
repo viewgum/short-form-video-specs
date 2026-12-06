@@ -3,6 +3,8 @@
 Safe zones for TikTok, YouTube Shorts, Instagram Reels and Facebook Reels in pixels, as JSON, transparent PNG templates, a
 JavaScript module and a small command line tool. No dependencies.
 
+Made by [ViewGum](https://viewgum.com).
+
 On a 1080 x 1920 frame, text that stays at least **288 px from the top, 672 px from the bottom, 120 px from the left and 192 px
 from the right, and out of the right 300 px below y = 840** is inside all four apps' published 9:16 safe zones at once.
 
